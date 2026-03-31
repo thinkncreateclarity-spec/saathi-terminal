@@ -1,0 +1,9 @@
+[project]
+name = "saathi-terminal"
+version = "0.0.1"
+description = "Incubator – Saathi Terminal for safer digital usage"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+saathi-terminal = "saathi_terminal.__main__:main"
